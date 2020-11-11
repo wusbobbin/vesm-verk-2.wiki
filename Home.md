@@ -1,1 +1,1 @@
-***verkefni 2 í verksmiðju***. Verkefnið sníst um að gera box fyrir arduion og breadoard í inkscape. boxið á að geta skipt í tvo helminga þannig hægt er að passa arduino eða breadbord í annanhvorn helming. 
+***verkefni 2 í verksmiðju***. Verkefnið sníst um að gera box fyrir arduio og breadoard í inkscape. boxið á að geta skipt í tvo helminga þannig hægt er að passa arduino eða breadbord í annanhvorn helming. 
